@@ -1,0 +1,3 @@
+deployment_environment: learning
+application_name: ansible-demo
+deployment_region: local
